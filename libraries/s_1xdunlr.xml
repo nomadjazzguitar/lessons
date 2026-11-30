@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<library version="10.4" id="s_1xdunlr" type="student" created="05/10/2026" modified="23/11/2026" level="1" name="Mis Clases online">
+<library version="11.4" id="s_1xdunlr" type="student" created="05/10/2026" modified="30/11/2026" level="1" name="Mis Clases online">
 	<desc></desc>
 	<categories>
 		<category id="c3gtir">Google Meet</category>
@@ -9,6 +9,7 @@
 		<category id="1ts872o">02/11/2026 Patrones Pentatónica Cuartas</category>
 		<category id="1tejhst">16/11/2026 Acordes por cuartas, Temas</category>
 		<category id="1u2rdds">23/11/2026 Repaso Modos y Blues. Test</category>
+		<category id="146u24f">30/11/2026 Clase Presencial</category>
 	</categories>
 	<project id="1phsmbb" title="Acceso Reuniones Online" category="c3gtir" projectType="multimedia">
 		<resources>
@@ -781,143 +782,163 @@
 	</project>
 	<project id="13e2cea" title="Resumen clase" category="1u2rdds" projectType="multimedia">
 		<resources>
-			<resource type="text" content="&lt;![CDATA[&lt;h2&gt;Resumen de Clase – 23/11/2026&lt;/h2&gt;
-
-&lt;h3&gt;1. Armonía y estructuras del blues&lt;/h3&gt;
-&lt;p&gt;Se repasaron las principales formas del blues y sus diferencias:&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;&lt;strong&gt;Blues básico:&lt;/strong&gt; estructura basada en los grados I, IV y V.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;Blues dominante:&lt;/strong&gt; incorpora dominantes secundarios, especialmente el dominante del IV grado, como ocurre en &lt;em&gt;D Natural Blues&lt;/em&gt;.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;Turnaround:&lt;/strong&gt; se trabajaron las fórmulas 1-6-2-5 y 6-2-5, así como su función de cierre y enlace entre coros.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;Blues menor:&lt;/strong&gt; basado principalmente en el I menor, con posibilidad de incorporar el IV menor y diferentes variantes en la conclusión.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Se analizaron también distintos ejemplos y temas, como &lt;em&gt;Blue Monk&lt;/em&gt;, &lt;em&gt;Mr. P.C.&lt;/em&gt;, &lt;em&gt;Equinox&lt;/em&gt; y &lt;em&gt;Afro Blue&lt;/em&gt;, diferenciando los blues tradicionales, los blues de jazz y los blues menores.&lt;/p&gt;
-
-&lt;h3&gt;2. Comprensión de los modos&lt;/h3&gt;
-&lt;p&gt;Se profundizó en la relación entre los modos y el centro tonal. Se explicó que no basta con tocar las notas de una escala: para conseguir el sonido de un modo es necesario que la armonía, el acompañamiento y la propia interpretación establezcan y refuercen un centro tonal.&lt;/p&gt;
-&lt;p&gt;Se trabajaron especialmente:&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;&lt;strong&gt;Dórico:&lt;/strong&gt; escala menor con sexta mayor. Se utilizó Re menor como ejemplo.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;Eólico:&lt;/strong&gt; escala menor natural, correspondiente al sexto grado de la tonalidad mayor.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;Frigio:&lt;/strong&gt; escala menor caracterizada por su segunda menor.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;Lidio:&lt;/strong&gt; modo mayor con cuarta aumentada (#4).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Se compararon las estructuras interválicas de las escalas menores, prestando atención a las diferencias entre la segunda y la sexta, que son las notas características que permiten distinguir los modos.&lt;/p&gt;
-
-&lt;h3&gt;3. Pensar en intervalos y grados&lt;/h3&gt;
-&lt;p&gt;Se insistió en la importancia de dejar de pensar exclusivamente en nombres de notas y comenzar a visualizar las escalas mediante sus intervalos y grados. Este enfoque facilita la comprensión de las estructuras y su aplicación en cualquier tonalidad y posición del mástil.&lt;/p&gt;
-&lt;p&gt;También se trabajó la relación entre los modos y sus tonalidades mayores relativas, utilizando como recurso práctico la identificación de los grados de cada escala.&lt;/p&gt;
-
-&lt;h3&gt;4. Aplicación práctica y escucha&lt;/h3&gt;
-&lt;p&gt;Se utilizaron ejemplos musicales y bases de acompañamiento para experimentar con los diferentes sonidos modales. Se retomó el trabajo sobre Re menor dórico, practicando acordes e improvisación sobre un centro tonal estable.&lt;/p&gt;
-&lt;p&gt;Se comentaron además diferentes temas de blues y jazz para reconocer sus estructuras armónicas y comprender cómo se aplican estos conceptos en situaciones musicales reales.&lt;/p&gt;
-
-&lt;h3&gt;5. Trabajo para la próxima clase&lt;/h3&gt;
-&lt;ul&gt;
-    &lt;li&gt;Repasar las distintas estructuras del blues: básico, dominante y menor.&lt;/li&gt;
-    &lt;li&gt;Practicar las progresiones de turnaround, especialmente 1-6-2-5 y 6-2-5.&lt;/li&gt;
-    &lt;li&gt;Estudiar las estructuras interválicas de los modos dórico, eólico, frigio y lidio.&lt;/li&gt;
-    &lt;li&gt;Practicar la improvisación sobre un acompañamiento estático en Re menor, experimentando con los sonidos dórico, eólico y frigio.&lt;/li&gt;
-    &lt;li&gt;Trabajar los acordes y las estructuras por cuartas en distintas posiciones del mástil.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;Objetivo principal&lt;/h3&gt;
-&lt;p&gt;Comprender y aplicar las estructuras armónicas del blues y los principios de la música modal, desarrollando la capacidad de identificar los centros tonales y construir sonoridades mediante el uso consciente de intervalos y grados.&lt;/p&gt;]]&gt;" width="100" />
+			<resource type="text" content="&lt;![CDATA[&lt;h2&gt;Resumen de Clase – 23/11/2026&lt;/h2&gt;  &lt;h3&gt;1. Armonía y estructuras del blues&lt;/h3&gt; &lt;p&gt;Se repasaron las principales formas del blues y sus diferencias:&lt;/p&gt; &lt;ul&gt;     &lt;li&gt;&lt;strong&gt;Blues básico:&lt;/strong&gt; estructura basada en los grados I, IV y V.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;Blues dominante:&lt;/strong&gt; incorpora dominantes secundarios, especialmente el dominante del IV grado, como ocurre en &lt;em&gt;D Natural Blues&lt;/em&gt;.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;Turnaround:&lt;/strong&gt; se trabajaron las fórmulas 1-6-2-5 y 6-2-5, así como su función de cierre y enlace entre coros.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;Blues menor:&lt;/strong&gt; basado principalmente en el I menor, con posibilidad de incorporar el IV menor y diferentes variantes en la conclusión.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;Se analizaron también distintos ejemplos y temas, como &lt;em&gt;Blue Monk&lt;/em&gt;, &lt;em&gt;Mr. P.C.&lt;/em&gt;, &lt;em&gt;Equinox&lt;/em&gt; y &lt;em&gt;Afro Blue&lt;/em&gt;, diferenciando los blues tradicionales, los blues de jazz y los blues menores.&lt;/p&gt;  &lt;h3&gt;2. Comprensión de los modos&lt;/h3&gt; &lt;p&gt;Se profundizó en la relación entre los modos y el centro tonal. Se explicó que no basta con tocar las notas de una escala: para conseguir el sonido de un modo es necesario que la armonía, el acompañamiento y la propia interpretación establezcan y refuercen un centro tonal.&lt;/p&gt; &lt;p&gt;Se trabajaron especialmente:&lt;/p&gt; &lt;ul&gt;     &lt;li&gt;&lt;strong&gt;Dórico:&lt;/strong&gt; escala menor con sexta mayor. Se utilizó Re menor como ejemplo.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;Eólico:&lt;/strong&gt; escala menor natural, correspondiente al sexto grado de la tonalidad mayor.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;Frigio:&lt;/strong&gt; escala menor caracterizada por su segunda menor.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;Lidio:&lt;/strong&gt; modo mayor con cuarta aumentada (#4).&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;Se compararon las estructuras interválicas de las escalas menores, prestando atención a las diferencias entre la segunda y la sexta, que son las notas características que permiten distinguir los modos.&lt;/p&gt;  &lt;h3&gt;3. Pensar en intervalos y grados&lt;/h3&gt; &lt;p&gt;Se insistió en la importancia de dejar de pensar exclusivamente en nombres de notas y comenzar a visualizar las escalas mediante sus intervalos y grados. Este enfoque facilita la comprensión de las estructuras y su aplicación en cualquier tonalidad y posición del mástil.&lt;/p&gt; &lt;p&gt;También se trabajó la relación entre los modos y sus tonalidades mayores relativas, utilizando como recurso práctico la identificación de los grados de cada escala.&lt;/p&gt;  &lt;h3&gt;4. Aplicación práctica y escucha&lt;/h3&gt; &lt;p&gt;Se utilizaron ejemplos musicales y bases de acompañamiento para experimentar con los diferentes sonidos modales. Se retomó el trabajo sobre Re menor dórico, practicando acordes e improvisación sobre un centro tonal estable.&lt;/p&gt; &lt;p&gt;Se comentaron además diferentes temas de blues y jazz para reconocer sus estructuras armónicas y comprender cómo se aplican estos conceptos en situaciones musicales reales.&lt;/p&gt;  &lt;h3&gt;5. Trabajo para la próxima clase&lt;/h3&gt; &lt;ul&gt;     &lt;li&gt;Repasar las distintas estructuras del blues: básico, dominante y menor.&lt;/li&gt;     &lt;li&gt;Practicar las progresiones de turnaround, especialmente 1-6-2-5 y 6-2-5.&lt;/li&gt;     &lt;li&gt;Estudiar las estructuras interválicas de los modos dórico, eólico, frigio y lidio.&lt;/li&gt;     &lt;li&gt;Practicar la improvisación sobre un acompañamiento estático en Re menor, experimentando con los sonidos dórico, eólico y frigio.&lt;/li&gt;     &lt;li&gt;Trabajar los acordes y las estructuras por cuartas en distintas posiciones del mástil.&lt;/li&gt; &lt;/ul&gt;  &lt;h3&gt;Objetivo principal&lt;/h3&gt; &lt;p&gt;Comprender y aplicar las estructuras armónicas del blues y los principios de la música modal, desarrollando la capacidad de identificar los centros tonales y construir sonoridades mediante el uso consciente de intervalos y grados.&lt;/p&gt;]]&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="13ue4ot" title="Resumen de clase" category="146u24f" projectType="multimedia">
+		<resources>
+			<resource type="text" content="&lt;![CDATA[&lt;h2&gt;Resumen de la clase – 30/11/2026&lt;/h2&gt;  &lt;p&gt;&lt;strong&gt;Tema principal:&lt;/strong&gt; Relación entre las escalas pentatónicas y los modos, construcción de acordes y localización de intervalos en el mástil.&lt;/p&gt;  &lt;h4&gt;1. Pentatónicas y modos&lt;/h4&gt; &lt;ul&gt;     &lt;li&gt;Relación entre las pentatónicas mayores y sus relativas menores.&lt;/li&gt;     &lt;li&gt;Uso de la pentatónica menor como base para trabajar los modos menores: eólico, dórico y frigio.&lt;/li&gt;     &lt;li&gt;Diferencias entre estos modos a partir de sus intervalos característicos, especialmente la segunda (9.ª) y la sexta.&lt;/li&gt;     &lt;li&gt;El modo locrio se diferencia por su quinta bemol, por lo que no contiene la misma estructura pentatónica.&lt;/li&gt;     &lt;li&gt;Aplicación de las pentatónicas para orientarse al improvisar y localizar las notas que cambian de un modo a otro.&lt;/li&gt; &lt;/ul&gt;  &lt;h4&gt;2. Construcción de acordes&lt;/h4&gt; &lt;ul&gt;     &lt;li&gt;Repaso de las cuatro estructuras básicas de tríadas: mayor, menor, disminuida y aumentada.&lt;/li&gt;     &lt;li&gt;Introducción a las cuatríadas mediante la incorporación de séptimas mayores y menores.&lt;/li&gt;     &lt;li&gt;Importancia de conocer bien unas pocas estructuras básicas para después modificarlas, en lugar de memorizar multitud de posiciones.&lt;/li&gt;     &lt;li&gt;Uso de la superposición de acordes para obtener tensiones y nuevos colores armónicos.&lt;/li&gt;     &lt;li&gt;Repaso de los acordes suspendidos (sus2 y sus4), que sustituyen la tercera por la segunda o la cuarta.&lt;/li&gt; &lt;/ul&gt;  &lt;h4&gt;3. Visualización de intervalos en el mástil&lt;/h4&gt; &lt;ul&gt;     &lt;li&gt;Localización de la tónica, la quinta y la octava a partir de distintas posiciones de referencia.&lt;/li&gt;     &lt;li&gt;Construcción de una estructura visual basada en la secuencia 1–5–1–3–5–1.&lt;/li&gt;     &lt;li&gt;Localización de terceras mayores y menores, así como de séptimas mayores y menores.&lt;/li&gt;     &lt;li&gt;Uso de estas referencias para encontrar posteriormente las tensiones: novenas, oncenas y sextas/trecenas.&lt;/li&gt;     &lt;li&gt;Importancia de comprender la organización del mástil y memorizar las relaciones entre intervalos.&lt;/li&gt; &lt;/ul&gt;  &lt;h4&gt;4. Aplicación práctica de los modos&lt;/h4&gt; &lt;ul&gt;     &lt;li&gt;Trabajo sobre las diferencias entre los modos eólico, dórico y frigio.&lt;/li&gt;     &lt;li&gt;Identificación de la novena natural o bemol y de la sexta mayor o menor como intervalos especialmente útiles para distinguirlos.&lt;/li&gt;     &lt;li&gt;Localización de estas notas en diferentes zonas del diapasón.&lt;/li&gt;     &lt;li&gt;Aplicación de las pentatónicas como punto de partida para improvisar y añadir después las notas características de cada modo.&lt;/li&gt; &lt;/ul&gt;  &lt;h4&gt;Trabajo para practicar&lt;/h4&gt; &lt;ul&gt;     &lt;li&gt;Repasar las pentatónicas menores y relacionarlas con los modos eólico, dórico y frigio.&lt;/li&gt;     &lt;li&gt;Practicar la localización de la tónica, quinta, tercera y séptima en distintas zonas del mástil.&lt;/li&gt;     &lt;li&gt;Memorizar la estructura 1–5–1–3–5–1 como referencia para construir acordes.&lt;/li&gt;     &lt;li&gt;Trabajar especialmente la localización de las novenas y las sextas, tanto mayores como menores.&lt;/li&gt;     &lt;li&gt;Improvisar utilizando una pentatónica y añadir las notas que caracterizan cada modo.&lt;/li&gt; &lt;/ul&gt;]]&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="tnxh7z" title="Formas de las triadas en guitarra" category="146u24f" projectType="fretboard">
+		<settings>
+			<fretboardType>fretboard</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>18</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>1</figure>
+			<tipoSecuencia>up</tipoSecuencia>
+			<direccion>false</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>1</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>false</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>false</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation></notation>
+		</settings>
+		<notes>
+			<note string="5" fret="3" color="#0080ff" text="1" chord="" order="1"/>
+			<note string="4" fret="5" color="#0080ff" text="5" chord="" order="2"/>
+			<note string="3" fret="5" color="#0080ff" text="1" chord="" order="11"/>
+			<note string="2" fret="4" color="#00aa00" text="3" chord="" order="18"/>
+			<note string="2" fret="3" color="#00aa00" text="b3" chord="" order="19"/>
+			<note string="4" fret="10" color="#0080ff" text="1" chord="" order="21"/>
+			<note string="3" fret="12" color="#0080ff" text="5" chord="" order="22"/>
+			<note string="2" fret="12" color="#0080ff" text="1" chord="" order="23"/>
+			<note string="1" fret="12" color="#00aa00" text="3" chord="" order="25"/>
+			<note string="1" fret="11" color="#00aa00" text="b3" chord="" order="26"/>
+			<note string="1" fret="3" color="#0080ff" text="5" chord="" order="28"/>
+			<note string="0" fret="10" color="#0080ff" text="5" chord="" order="29"/>
+			<note string="0" fret="3" color="#0080ff" text="1" chord="" order="30"/>
+		</notes>
+		<resources>
+			<resource type="text" content="&lt;![CDATA[Deberías aprenderte, al menos, estas formas de acordes triada en guitarra para luego poder identificar donde están las tensiones de los acordes. Sabiendo donde está la tónica sabrás donde esta la segunda y la séptima, si sabes donde está la quinta sabrás donde se encuentran las cuartas y sextas, y si sabes las terceras sabrás donde están las segundas y cuartas...]]&gt;" width="100" />
 		</resources>
 	</project>
 	<project id="1p5oyiy" title="Preguntas Test Modal" category="1u2rdds" projectType="multimedia">
 		<resources>
-			<resource type="text" content="&lt;![CDATA[&lt;h3&gt;1. ¿Qué elemento determina principalmente que una escala suene en un modo concreto?&lt;/h3&gt;
-&lt;ul&gt;
-    &lt;li&gt;A. La armadura de la tonalidad&lt;/li&gt;
-    &lt;li&gt;B. El centro tonal establecido por la melodía y el acompañamiento&lt;/li&gt;
-    &lt;li&gt;C. La nota más aguda de la melodía&lt;/li&gt;
-    &lt;li&gt;D. La velocidad de ejecución&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;2. ¿Qué intervalo caracteriza especialmente al modo dórico frente al modo eólico, ambos menores?&lt;/h3&gt;
-&lt;ul&gt;
-    &lt;li&gt;A. La segunda menor&lt;/li&gt;
-    &lt;li&gt;B. La sexta mayor&lt;/li&gt;
-    &lt;li&gt;C. La cuarta aumentada&lt;/li&gt;
-    &lt;li&gt;D. La séptima mayor&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;3. ¿Qué fórmula de intervalos corresponde al modo frigio?&lt;/h3&gt;
-&lt;ul&gt;
-    &lt;li&gt;A. 1 – 2 – 3 – 4 – 5 – 6 – 7&lt;/li&gt;
-    &lt;li&gt;B. 1 – 2 – b3 – 4 – 5 – 6 – b7&lt;/li&gt;
-    &lt;li&gt;C. 1 – b2 – b3 – 4 – 5 – b6 – b7&lt;/li&gt;
-    &lt;li&gt;D. 1 – 2 – 3 – #4 – 5 – 6 – 7&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;4. El modo lidio se caracteriza por tener una cuarta aumentada respecto a la tónica.&lt;/h3&gt;
-&lt;ul&gt;
-    &lt;li&gt;A. Verdadero&lt;/li&gt;
-    &lt;li&gt;B. Falso&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;5. Si improvisamos sobre un acorde de Dm y queremos obtener un sonido dórico, ¿qué nota debemos destacar frente al sonido menor natural?&lt;/h3&gt;
-&lt;ul&gt;
-    &lt;li&gt;A. Si natural&lt;/li&gt;
-    &lt;li&gt;B. Si bemol&lt;/li&gt;
-    &lt;li&gt;C. Mi bemol&lt;/li&gt;
-    &lt;li&gt;D. Do sostenido&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;6. ¿Qué afirmación describe mejor la diferencia entre tocar una escala y crear un sonido modal?&lt;/h3&gt;
-&lt;ul&gt;
-    &lt;li&gt;A. Tocar únicamente notas largas&lt;/li&gt;
-    &lt;li&gt;B. Utilizar las notas de una escala sin importar la armonía&lt;/li&gt;
-    &lt;li&gt;C. Establecer un centro tonal y destacar los intervalos característicos del modo&lt;/li&gt;
-    &lt;li&gt;D. Cambiar de acorde en cada compás&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;7. El modo eólico tiene sexta mayor, igual que el modo dórico.&lt;/h3&gt;
-&lt;ul&gt;
-    &lt;li&gt;A. Verdadero&lt;/li&gt;
-    &lt;li&gt;B. Falso&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;8. ¿Cuáles de estas características corresponden al modo dórico? (Selecciona todas las correctas)&lt;/h3&gt;
-&lt;ul&gt;
-    &lt;li&gt;A. Tercera menor&lt;/li&gt;
-    &lt;li&gt;B. Sexta mayor&lt;/li&gt;
-    &lt;li&gt;C. Segunda menor&lt;/li&gt;
-    &lt;li&gt;D. Séptima menor&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;9. Si utilizamos las notas de Do mayor, pero establecemos Re como centro tonal y punto de reposo, ¿qué modo estamos utilizando?&lt;/h3&gt;
-&lt;ul&gt;
-    &lt;li&gt;A. Re eólico&lt;/li&gt;
-    &lt;li&gt;B. Re dórico&lt;/li&gt;
-    &lt;li&gt;C. Re frigio&lt;/li&gt;
-    &lt;li&gt;D. Re lidio&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;10. ¿Qué recurso puede ayudar a practicar la sonoridad modal en la guitarra?&lt;/h3&gt;
-&lt;ul&gt;
-    &lt;li&gt;A. Improvisar sobre una progresión II–V–I que cambia continuamente de tonalidad&lt;/li&gt;
-    &lt;li&gt;B. Improvisar sobre un acompañamiento estático de Dm explorando diferentes modos&lt;/li&gt;
-    &lt;li&gt;C. Tocar únicamente arpegios mayores sobre cualquier acorde menor&lt;/li&gt;
-    &lt;li&gt;D. Cambiar de escala en cada nota del acorde&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;br&gt;&lt;br&gt;
-&lt;h3&gt;Respuestas correctas&lt;/h3&gt;
-
-&lt;ol&gt;
-    &lt;li&gt;&lt;strong&gt;B.&lt;/strong&gt; El centro tonal establecido por la melodía y el acompañamiento.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;B.&lt;/strong&gt; La sexta mayor.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;C.&lt;/strong&gt; 1 - b2 - b3 - 4 - 5 - b6 - b7.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;Verdadero.&lt;/strong&gt; El modo lidio se caracteriza por su cuarta aumentada (#4).&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;A.&lt;/strong&gt; Si natural (B).&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;C.&lt;/strong&gt; Establecer un centro tonal y enfatizar los intervalos característicos del modo.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;Falso.&lt;/strong&gt; El modo eólico tiene sexta menor, mientras que el dórico tiene sexta mayor.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;A, B y D.&lt;/strong&gt; Tercera menor, sexta mayor y séptima menor.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;B.&lt;/strong&gt; Re dórico.&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;B.&lt;/strong&gt; Practicar sobre un acompañamiento estático en Re menor y explorar diferentes modos.&lt;/li&gt;
-&lt;/ol&gt;]]&gt;" width="100" />
+			<resource type="text" content="&lt;![CDATA[&lt;h3&gt;1. ¿Qué elemento determina principalmente que una escala suene en un modo concreto?&lt;/h3&gt; &lt;ul&gt;     &lt;li&gt;A. La armadura de la tonalidad&lt;/li&gt;     &lt;li&gt;B. El centro tonal establecido por la melodía y el acompañamiento&lt;/li&gt;     &lt;li&gt;C. La nota más aguda de la melodía&lt;/li&gt;     &lt;li&gt;D. La velocidad de ejecución&lt;/li&gt; &lt;/ul&gt;  &lt;h3&gt;2. ¿Qué intervalo caracteriza especialmente al modo dórico frente al modo eólico, ambos menores?&lt;/h3&gt; &lt;ul&gt;     &lt;li&gt;A. La segunda menor&lt;/li&gt;     &lt;li&gt;B. La sexta mayor&lt;/li&gt;     &lt;li&gt;C. La cuarta aumentada&lt;/li&gt;     &lt;li&gt;D. La séptima mayor&lt;/li&gt; &lt;/ul&gt;  &lt;h3&gt;3. ¿Qué fórmula de intervalos corresponde al modo frigio?&lt;/h3&gt; &lt;ul&gt;     &lt;li&gt;A. 1 – 2 – 3 – 4 – 5 – 6 – 7&lt;/li&gt;     &lt;li&gt;B. 1 – 2 – b3 – 4 – 5 – 6 – b7&lt;/li&gt;     &lt;li&gt;C. 1 – b2 – b3 – 4 – 5 – b6 – b7&lt;/li&gt;     &lt;li&gt;D. 1 – 2 – 3 – #4 – 5 – 6 – 7&lt;/li&gt; &lt;/ul&gt;  &lt;h3&gt;4. El modo lidio se caracteriza por tener una cuarta aumentada respecto a la tónica.&lt;/h3&gt; &lt;ul&gt;     &lt;li&gt;A. Verdadero&lt;/li&gt;     &lt;li&gt;B. Falso&lt;/li&gt; &lt;/ul&gt;  &lt;h3&gt;5. Si improvisamos sobre un acorde de Dm y queremos obtener un sonido dórico, ¿qué nota debemos destacar frente al sonido menor natural?&lt;/h3&gt; &lt;ul&gt;     &lt;li&gt;A. Si natural&lt;/li&gt;     &lt;li&gt;B. Si bemol&lt;/li&gt;     &lt;li&gt;C. Mi bemol&lt;/li&gt;     &lt;li&gt;D. Do sostenido&lt;/li&gt; &lt;/ul&gt;  &lt;h3&gt;6. ¿Qué afirmación describe mejor la diferencia entre tocar una escala y crear un sonido modal?&lt;/h3&gt; &lt;ul&gt;     &lt;li&gt;A. Tocar únicamente notas largas&lt;/li&gt;     &lt;li&gt;B. Utilizar las notas de una escala sin importar la armonía&lt;/li&gt;     &lt;li&gt;C. Establecer un centro tonal y destacar los intervalos característicos del modo&lt;/li&gt;     &lt;li&gt;D. Cambiar de acorde en cada compás&lt;/li&gt; &lt;/ul&gt;  &lt;h3&gt;7. El modo eólico tiene sexta mayor, igual que el modo dórico.&lt;/h3&gt; &lt;ul&gt;     &lt;li&gt;A. Verdadero&lt;/li&gt;     &lt;li&gt;B. Falso&lt;/li&gt; &lt;/ul&gt;  &lt;h3&gt;8. ¿Cuáles de estas características corresponden al modo dórico? (Selecciona todas las correctas)&lt;/h3&gt; &lt;ul&gt;     &lt;li&gt;A. Tercera menor&lt;/li&gt;     &lt;li&gt;B. Sexta mayor&lt;/li&gt;     &lt;li&gt;C. Segunda menor&lt;/li&gt;     &lt;li&gt;D. Séptima menor&lt;/li&gt; &lt;/ul&gt;  &lt;h3&gt;9. Si utilizamos las notas de Do mayor, pero establecemos Re como centro tonal y punto de reposo, ¿qué modo estamos utilizando?&lt;/h3&gt; &lt;ul&gt;     &lt;li&gt;A. Re eólico&lt;/li&gt;     &lt;li&gt;B. Re dórico&lt;/li&gt;     &lt;li&gt;C. Re frigio&lt;/li&gt;     &lt;li&gt;D. Re lidio&lt;/li&gt; &lt;/ul&gt;  &lt;h3&gt;10. ¿Qué recurso puede ayudar a practicar la sonoridad modal en la guitarra?&lt;/h3&gt; &lt;ul&gt;     &lt;li&gt;A. Improvisar sobre una progresión II–V–I que cambia continuamente de tonalidad&lt;/li&gt;     &lt;li&gt;B. Improvisar sobre un acompañamiento estático de Dm explorando diferentes modos&lt;/li&gt;     &lt;li&gt;C. Tocar únicamente arpegios mayores sobre cualquier acorde menor&lt;/li&gt;     &lt;li&gt;D. Cambiar de escala en cada nota del acorde&lt;/li&gt; &lt;/ul&gt;  &lt;br&gt;&lt;br&gt; &lt;h3&gt;Respuestas correctas&lt;/h3&gt;  &lt;ol&gt;     &lt;li&gt;&lt;strong&gt;B.&lt;/strong&gt; El centro tonal establecido por la melodía y el acompañamiento.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;B.&lt;/strong&gt; La sexta mayor.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;C.&lt;/strong&gt; 1 - b2 - b3 - 4 - 5 - b6 - b7.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;Verdadero.&lt;/strong&gt; El modo lidio se caracteriza por su cuarta aumentada (#4).&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;A.&lt;/strong&gt; Si natural (B).&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;C.&lt;/strong&gt; Establecer un centro tonal y enfatizar los intervalos característicos del modo.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;Falso.&lt;/strong&gt; El modo eólico tiene sexta menor, mientras que el dórico tiene sexta mayor.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;A, B y D.&lt;/strong&gt; Tercera menor, sexta mayor y séptima menor.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;B.&lt;/strong&gt; Re dórico.&lt;/li&gt;     &lt;li&gt;&lt;strong&gt;B.&lt;/strong&gt; Practicar sobre un acompañamiento estático en Re menor y explorar diferentes modos.&lt;/li&gt; &lt;/ol&gt;]]&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="1lkcl6n" title="Escalas pentatónicas dentro de la diatónica" category="146u24f" projectType="multimedia">
+		<resources>
+			<resource type="image" content="escalas pentatonicas de la diatónica.png" width="70" />
+			<resource type="text" content="&lt;![CDATA[Dentro de la escala diatónica (en el ejemplo de la imagen con Do, Re, Mi, Fa, Sol, La, Si) tenemos 3 escalas pentatónicas (mayores o menores). Las notas que cambian en las escalas mayores son la 4 o la 7, y en las menores la 2 o la 6.  Revisa el archivo de las escalas modales.]]&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="1w35kci" title="Escalas menores desde la pentatónica" category="146u24f" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>19</fretCount>
+			<displayMode>false</displayMode>
+			<inlays>false</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>1</figure>
+			<tipoSecuencia>up</tipoSecuencia>
+			<direccion>false</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>1</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>false</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>false</showFretNumbers>
+			<bpm>90</bpm>
+			<key>Bb</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation></notation>
+		</settings>
+		<notes>
+			<note string="5" fret="2" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="5" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="2" color="#0080ff" text="" chord="" order="3"/>
+			<note string="3" fret="2" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="4" color="#0080ff" text="" chord="" order="6"/>
+			<note string="2" fret="2" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="4" color="#0080ff" text="" chord="" order="8"/>
+			<note string="1" fret="2" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="5" color="#0080ff" text="" chord="" order="10"/>
+			<note string="0" fret="2" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="5" color="#0080ff" text="" chord="" order="12"/>
+			<note string="5" fret="8" color="#0080ff" text="" chord="" order="13"/>
+			<note string="5" fret="11" color="#0080ff" text="" chord="" order="14"/>
+			<note string="4" fret="8" color="#0080ff" text="" chord="" order="15"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="16"/>
+			<note string="3" fret="8" color="#0080ff" text="" chord="" order="17"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="18"/>
+			<note string="2" fret="8" color="#0080ff" text="" chord="" order="19"/>
+			<note string="2" fret="10" color="#0080ff" text="" chord="" order="20"/>
+			<note string="1" fret="8" color="#0080ff" text="" chord="" order="21"/>
+			<note string="1" fret="11" color="#0080ff" text="" chord="" order="22"/>
+			<note string="0" fret="8" color="#0080ff" text="" chord="" order="23"/>
+			<note string="0" fret="11" color="#0080ff" text="" chord="" order="24"/>
+			<note string="5" fret="14" color="#0080ff" text="" chord="" order="25"/>
+			<note string="5" fret="17" color="#0080ff" text="" chord="" order="26"/>
+			<note string="4" fret="14" color="#0080ff" text="" chord="" order="27"/>
+			<note string="4" fret="16" color="#0080ff" text="" chord="" order="28"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="29"/>
+			<note string="3" fret="16" color="#0080ff" text="" chord="" order="30"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="31"/>
+			<note string="2" fret="16" color="#0080ff" text="" chord="" order="32"/>
+			<note string="1" fret="14" color="#0080ff" text="" chord="" order="33"/>
+			<note string="1" fret="17" color="#0080ff" text="" chord="" order="34"/>
+			<note string="0" fret="14" color="#0080ff" text="" chord="" order="35"/>
+			<note string="0" fret="17" color="#0080ff" text="" chord="" order="36"/>
+			<note string="5" fret="10" color="#ff0000" text="" chord="" order="39"/>
+			<note string="0" fret="10" color="#ff0000" text="" chord="" order="40"/>
+			<note string="0" fret="15" color="#ff0000" text="" chord="" order="41"/>
+			<note string="5" fret="15" color="#ff0000" text="" chord="" order="42"/>
+			<note string="2" fret="7" color="#ff0000" text="" chord="" order="44"/>
+			<note string="3" fret="17" color="#ff0000" text="" chord="" order="45"/>
+			<note string="1" fret="15" color="#00aa00" text="" chord="" order="47"/>
+			<note string="4" fret="4" color="#0080ff" text="" chord="" order="48"/>
+			<note string="4" fret="17" color="#00aa00" text="" chord="" order="50"/>
+			<note string="1" fret="10" color="#00aa00" text="" chord="" order="51"/>
+			<note string="3" fret="7" color="#00aa00" text="" chord="" order="52"/>
+			<note string="1" fret="3" color="#00aa00" text="b6" chord="" order="53"/>
+			<note string="4" fret="5" color="#00aa00" text="b6" chord="" order="54"/>
+			<note string="0" fret="4" color="#ff0000" text="2" chord="" order="55"/>
+			<note string="2" fret="1" color="#ff0000" text="2" chord="" order="56"/>
+			<note string="5" fret="4" color="#ff0000" text="2" chord="" order="57"/>
+		</notes>
+		<resources>
+			<resource type="text" content="&lt;![CDATA[&lt;ul&gt; &lt;li&gt;1. Escala EÓLICA: pentatónica menor + 2 y b6 (o 9 y b13)&lt;/li&gt; &lt;li&gt;2. Escala DÓRICA: pentatónica menor + 2 y 6 (o 9 y 13)&lt;/li&gt; &lt;li&gt;3. Escala FRIGIA: pentatónica menor + b2 y b6 (o b9 y b13)&lt;/li&gt; &lt;/ul&gt;]]&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="fqh217" title="D Natural - Solar: Backing Tracks" category="146u24f" projectType="multimedia">
+		<resources>
+			<resource type="audio" content="D Natural Blues Backing Track.mp3" width="100" />
+			<resource type="audio" content="15 So What(Melody).mp3" width="100" />
 		</resources>
 	</project>
 </library>
