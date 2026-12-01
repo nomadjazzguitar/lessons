@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<library version="16.1" id="s_1onds4h" type="student" created="29/09/2026" modified="24/11/2026" level="1" name="Mis Clases online">
+<library version="16.6" id="s_1onds4h" type="student" created="29/09/2026" modified="01/12/2026" level="1" name="Mis Clases online">
 	<desc></desc>
 	<categories>
 		<category id="1ay80if">29/09/2026 Arpegio menor I</category>
@@ -9,6 +9,7 @@
 		<category id="1donhoo">10/11/2026 Frases II-V-I</category>
 		<category id="1vo7y84">17/11/2026 Frases II-V-I</category>
 		<category id="ownc11">24/11/2026 Frases II-V-I. Aproximaciones</category>
+		<category id="3zivqg">01/12/2026 Lady Bird</category>
 	</categories>
 	<project id="h0kg1r" title="Fm primera posicion" category="1ay80if" projectType="fretboard">
 		<settings>
@@ -1650,6 +1651,69 @@
 	<project id="8hlyvt" title="Backing Track  Dm7-G7-C" category="ownc11" projectType="multimedia">
 		<resources>
 			<resource type="audio" content="Dm7-G7-Cmaj7.mp3" width="100" />
+		</resources>
+	</project>
+	<project id="1avs4wi" title="Resumen de clase" category="3zivqg" projectType="multimedia">
+		<resources>
+			<resource type="text" content="&lt;![CDATA[&lt;h2&gt;Resumen de clase: Lady Bird&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Fecha:&lt;/strong&gt; 1 de diciembre de 2026&lt;/p&gt;
+
+&lt;h3&gt;1. Análisis armónico y melódico&lt;/h2&gt;
+&lt;ul&gt;
+    &lt;li&gt;Análisis de la relación entre melodía y acordes, identificando los intervalos de las notas respecto a cada acorde.&lt;/li&gt;
+    &lt;li&gt;Estudio de los cambios de centro tonal y del intercambio modal, especialmente entre Do mayor, Do menor y Mi bemol mayor.&lt;/li&gt;
+    &lt;li&gt;Identificación de tensiones y alteraciones: novena, sexta, séptima bemol y quinta aumentada.&lt;/li&gt;
+    &lt;li&gt;Reconocimiento de notas cromáticas y aproximaciones a notas del acorde.&lt;/li&gt;
+    &lt;li&gt;Se recomienda utilizar las referencias de las notas en las cuerdas quinta y sexta de la guitarra para agilizar el análisis interválico.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;2. Armonización de la melodía&lt;/h2&gt;
+&lt;ul&gt;
+    &lt;li&gt;Exploración de diferentes posibilidades para armonizar la melodía utilizando notas de los acordes y sus tensiones.&lt;/li&gt;
+    &lt;li&gt;Práctica de estructuras de acordes, inversiones y disposiciones tipo Drop 2.&lt;/li&gt;
+    &lt;li&gt;Estudio de cómo integrar las notas melódicas en los acordes o resolverlas mediante aproximaciones cromáticas.&lt;/li&gt;
+    &lt;li&gt;Se propone practicar las armonizaciones lentamente para comprender mejor la relación entre melodía y armonía.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;3. Improvisación y enfoque escalístico&lt;/h2&gt;
+&lt;ul&gt;
+    &lt;li&gt;Trabajar inicialmente desde una perspectiva escalística, evitando recurrir constantemente a licks o frases aprendidas.&lt;/li&gt;
+    &lt;li&gt;Sobre los cambios principales, utilizar Do mayor y Mi bemol mayor, alternando entre ambos centros tonales.&lt;/li&gt;
+    &lt;li&gt;En la zona de La bemol, experimentar con Do menor como referencia.&lt;/li&gt;
+    &lt;li&gt;En los movimientos II-V, como La menor 7 - Re 7, trabajar con La dórico.&lt;/li&gt;
+    &lt;li&gt;Practicar el cambio entre escalas buscando notas cercanas de la siguiente tonalidad, tanto de forma ascendente como descendente.&lt;/li&gt;
+    &lt;li&gt;Incorporar cromatismos cuando sea necesario para enlazar las diferentes escalas.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;4. Trabajo práctico y tareas&lt;/h2&gt;
+&lt;ul&gt;
+    &lt;li&gt;Practicar la melodía de Lady Bird y analizar las relaciones interválicas con los acordes.&lt;/li&gt;
+    &lt;li&gt;Experimentar con la armonización de la melodía, prestando atención a las tensiones y a las distintas disposiciones de acordes.&lt;/li&gt;
+    &lt;li&gt;Trabajar la improvisación de forma escalística sobre Do mayor, Mi bemol mayor y Do menor.&lt;/li&gt;
+    &lt;li&gt;Utilizar los backing tracks preparados en clase para practicar los diferentes fragmentos por separado antes de unirlos.&lt;/li&gt;
+    &lt;li&gt;Una vez trabajados los fragmentos, practicar sobre el tema completo, prestando atención a los cambios de tonalidad.&lt;/li&gt;
+    &lt;li&gt;Continuar trabajando las aproximaciones y la construcción de frases a partir de los ejercicios anteriores.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;5. Material de trabajo&lt;/h2&gt;
+&lt;ul&gt;
+    &lt;li&gt;Backing tracks de Lady Bird por secciones y con diferentes progresiones armónicas.&lt;/li&gt;
+    &lt;li&gt;Grabación de referencia realizada durante la clase para estudiar la armonización de la melodía.&lt;/li&gt;
+    &lt;li&gt;Versión original del tema como referencia para el trabajo de improvisación.&lt;/li&gt;
+&lt;/ul&gt;]]&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="10arlb6" title="Lady Bird armonizado" category="3zivqg" projectType="multimedia">
+		<resources>
+			<resource type="video" content="20261201-20-21.webm" width="100" />
+		</resources>
+	</project>
+	<project id="1rgqjm7" title="Lady Bird Backing Tracks" category="3zivqg" projectType="multimedia">
+		<resources>
+			<resource type="audio" content="Lady Bird - Cmaj7 - Ebmaj7.mp3" width="100" />
+			<resource type="audio" content="Lady Bird - Cmaj7 - Abmaj7.mp3" width="100" />
+			<resource type="audio" content="Lady Bird Tema.mp3" width="100" />
+			<resource type="audio" content="121 - Lady Bird.mp3" width="100" />
 		</resources>
 	</project>
 </library>
