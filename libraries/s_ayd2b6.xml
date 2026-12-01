@@ -1,0 +1,991 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library version="4.4" id="s_ayd2b6" type="student" created="01/12/2026" modified="01/12/2026" level="1" name="Mis Clases online">
+	<desc></desc>
+	<categories>
+		<category id="1bk4n2t">01/12/2026 Pentatónicas</category>
+	</categories>
+	<project id="5gyger" title="Resumen de clase" category="1bk4n2t" projectType="multimedia">
+		<resources>
+			<resource type="text" content="&lt;![CDATA[&lt;h2&gt;Resumen de la clase – 01/12/2026&lt;/h2&gt;  &lt;p&gt;&lt;strong&gt;Tema principal:&lt;/strong&gt; Trabajo de técnica de púa, escalas pentatónicas e improvisación, prestando especial atención al ritmo, la construcción de frases y la expresión musical.&lt;/p&gt;  &lt;h4&gt;1. Técnica de púa y escalas pentatónicas&lt;/h4&gt; &lt;ul&gt;     &lt;li&gt;Ejercicios de púa alternada, combinando movimientos ascendentes y descendentes y cambios de cuerda.&lt;/li&gt;     &lt;li&gt;Práctica de las diferentes posiciones de la escala pentatónica en la guitarra.&lt;/li&gt;     &lt;li&gt;Realización de patrones melódicos dentro de la pentatónica para desarrollar fluidez y agilidad.&lt;/li&gt;     &lt;li&gt;Importancia de controlar la técnica y evitar tensiones innecesarias en la mano.&lt;/li&gt; &lt;/ul&gt;  &lt;h4&gt;2. Ritmo y subdivisiones&lt;/h4&gt; &lt;ul&gt;     &lt;li&gt;Repaso de las subdivisiones rítmicas: negras, corcheas, tresillos y semicorcheas.&lt;/li&gt;     &lt;li&gt;Aplicación de diferentes subdivisiones a los ejercicios de escalas, tanto ascendentes como descendentes.&lt;/li&gt;     &lt;li&gt;Trabajo con patrones de tresillos y compases de subdivisión ternaria, como el 12/8.&lt;/li&gt;     &lt;li&gt;Elección de un tempo adecuado para conseguir precisión y regularidad.&lt;/li&gt; &lt;/ul&gt;  &lt;h4&gt;3. Improvisación y construcción de frases&lt;/h4&gt; &lt;ul&gt;     &lt;li&gt;Aplicación de la pentatónica menor sobre bases musicales, tomando como referencia la tonalidad de La menor.&lt;/li&gt;     &lt;li&gt;Construcción de frases cortas y adaptadas a los cambios de acordes de la base.&lt;/li&gt;     &lt;li&gt;Importancia de identificar la tónica y utilizarla como punto de referencia para desarrollar las ideas melódicas.&lt;/li&gt;     &lt;li&gt;Trabajo de la expresividad y de la capacidad para construir melodías con sentido musical, evitando limitarse a recorrer escalas.&lt;/li&gt;     &lt;li&gt;Escucha y análisis de solos y ejemplos musicales para observar diferentes recursos de improvisación.&lt;/li&gt; &lt;/ul&gt;  &lt;h4&gt;4. Escucha y repertorio&lt;/h4&gt; &lt;ul&gt;     &lt;li&gt;Recuperación y repaso de solos de temas trabajados anteriormente.&lt;/li&gt;     &lt;li&gt;Escucha de diferentes estilos y guitarristas para ampliar referencias musicales.&lt;/li&gt;     &lt;li&gt;Observación de recursos técnicos como el tapping, el barrido y el alternate picking.&lt;/li&gt;     &lt;li&gt;Atención a la construcción melódica y al carácter vocal de las frases.&lt;/li&gt; &lt;/ul&gt;  &lt;h4&gt;Trabajo para practicar&lt;/h4&gt; &lt;ul&gt;     &lt;li&gt;Practicar los ejercicios de púa alternada cambiando de cuerda y combinando diferentes agrupaciones rítmicas.&lt;/li&gt;     &lt;li&gt;Repasar las cinco posiciones de la pentatónica menor y trabajar patrones ascendentes y descendentes.&lt;/li&gt;     &lt;li&gt;Aplicar los ejercicios de escalas con negras, corcheas, tresillos y semicorcheas, utilizando un metrónomo y un tempo cómodo.&lt;/li&gt;     &lt;li&gt;Improvisar sobre diferentes bases musicales, empezando con frases cortas y buscando desarrollar ideas melódicas propias.&lt;/li&gt;     &lt;li&gt;Repasar algunos de los solos del repertorio trabajado en clase.&lt;/li&gt; &lt;/ul&gt;]]&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="1q30v6k" title="Pentatonica 1º posicion" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up-down</tipoSecuencia>
+			<direccion>true</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>3</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="5" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="8" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="5" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="7" color="#0080ff" text="" chord="" order="4"/>
+			<note string="3" fret="5" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="7" color="#0080ff" text="" chord="" order="6"/>
+			<note string="2" fret="5" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="7" color="#0080ff" text="" chord="" order="8"/>
+			<note string="1" fret="5" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="8" color="#0080ff" text="" chord="" order="10"/>
+			<note string="0" fret="5" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="8" color="#0080ff" text="" chord="" order="12"/>
+		</notes>
+	</project>
+	<project id="1xp6hah" title="Pentatonica 2º posicion" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up-down</tipoSecuencia>
+			<direccion>true</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>3</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="8" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="7" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="4"/>
+			<note string="3" fret="7" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="6"/>
+			<note string="2" fret="7" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="8"/>
+			<note string="1" fret="8" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="10"/>
+			<note string="0" fret="8" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="12"/>
+		</notes>
+	</project>
+	<project id="1kb7qrv" title="Pentatonica 3º posicion" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up-down</tipoSecuencia>
+			<direccion>true</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>3</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="4"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="6"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="10"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="12"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="13"/>
+		</notes>
+	</project>
+	<project id="13o9kus" title="Pentatonica 4º posicion" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up-down</tipoSecuencia>
+			<direccion>true</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>3</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="4"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="6"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="8"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="10"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="12"/>
+		</notes>
+	</project>
+	<project id="nqnwbw" title="Pentatonica 5º posicion (1)" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up-down</tipoSecuencia>
+			<direccion>true</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>3</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="17" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="17" color="#0080ff" text="" chord="" order="4"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="17" color="#0080ff" text="" chord="" order="6"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="17" color="#0080ff" text="" chord="" order="8"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="17" color="#0080ff" text="" chord="" order="10"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="17" color="#0080ff" text="" chord="" order="12"/>
+		</notes>
+	</project>
+	<project id="1wfabt" title="Pentatonica 5º posicion (2)" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up-down</tipoSecuencia>
+			<direccion>true</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>3</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="3" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="5" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="3" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="5" color="#0080ff" text="" chord="" order="4"/>
+			<note string="3" fret="2" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="5" color="#0080ff" text="" chord="" order="6"/>
+			<note string="2" fret="2" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="5" color="#0080ff" text="" chord="" order="8"/>
+			<note string="1" fret="3" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="5" color="#0080ff" text="" chord="" order="10"/>
+			<note string="0" fret="3" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="5" color="#0080ff" text="" chord="" order="12"/>
+		</notes>
+	</project>
+	<project id="5ut9ss" title="Ejercicio 1" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up</tipoSecuencia>
+			<direccion>false</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>3</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="5" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="8" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="5" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="7" color="#0080ff" text="" chord="" order="6"/>
+			<note string="3" fret="5" color="#0080ff" text="" chord="" order="7"/>
+			<note string="3" fret="7" color="#0080ff" text="" chord="" order="8"/>
+			<note string="2" fret="5" color="#0080ff" text="" chord="" order="9"/>
+			<note string="2" fret="7" color="#0080ff" text="" chord="" order="10"/>
+			<note string="1" fret="5" color="#0080ff" text="" chord="" order="11"/>
+			<note string="1" fret="8" color="#0080ff" text="" chord="" order="12"/>
+			<note string="0" fret="5" color="#0080ff" text="" chord="" order="13"/>
+			<note string="0" fret="8" color="#0080ff" text="" chord="" order="14"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="15"/>
+			<note string="0" fret="8" color="#0080ff" text="" chord="" order="16"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="17"/>
+			<note string="1" fret="8" color="#0080ff" text="" chord="" order="18"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="19"/>
+			<note string="2" fret="7" color="#0080ff" text="" chord="" order="20"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="21"/>
+			<note string="3" fret="7" color="#0080ff" text="" chord="" order="22"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="23"/>
+			<note string="4" fret="7" color="#0080ff" text="" chord="" order="24"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="25"/>
+			<note string="5" fret="8" color="#0080ff" text="" chord="" order="26"/>
+		</notes>
+	</project>
+	<project id="7agbsn" title="Ejercicio 2" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up</tipoSecuencia>
+			<direccion>false</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>3</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="8" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="7" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="4"/>
+			<note string="3" fret="7" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="6"/>
+			<note string="2" fret="7" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="8"/>
+			<note string="1" fret="8" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="10"/>
+			<note string="0" fret="8" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="12"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="13"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="14"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="15"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="16"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="17"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="18"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="19"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="20"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="21"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="22"/>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="23"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="24"/>
+		</notes>
+	</project>
+	<project id="d9b032" title="Ejercicio 3" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up</tipoSecuencia>
+			<direccion>false</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>3</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="4"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="8"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="10"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="12"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="13"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="14"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="15"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="16"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="17"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="18"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="19"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="20"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="21"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="22"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="23"/>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="24"/>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="25"/>
+		</notes>
+	</project>
+	<project id="1kmnw63" title="Ejercicio 4" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up</tipoSecuencia>
+			<direccion>false</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>3</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="4"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="6"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="8"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="10"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="12"/>
+			<note string="0" fret="17" color="#0080ff" text="" chord="" order="13"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="14"/>
+			<note string="1" fret="17" color="#0080ff" text="" chord="" order="15"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="16"/>
+			<note string="2" fret="17" color="#0080ff" text="" chord="" order="17"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="18"/>
+			<note string="3" fret="17" color="#0080ff" text="" chord="" order="19"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="20"/>
+			<note string="4" fret="17" color="#0080ff" text="" chord="" order="21"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="22"/>
+			<note string="5" fret="17" color="#0080ff" text="" chord="" order="23"/>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="24"/>
+		</notes>
+	</project>
+	<project id="1qokf29" title="Ejercicio 5" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up</tipoSecuencia>
+			<direccion>false</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>3</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="17" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="17" color="#0080ff" text="" chord="" order="4"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="17" color="#0080ff" text="" chord="" order="6"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="17" color="#0080ff" text="" chord="" order="8"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="17" color="#0080ff" text="" chord="" order="10"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="17" color="#0080ff" text="" chord="" order="12"/>
+			<note string="0" fret="20" color="#0080ff" text="" chord="" order="13"/>
+			<note string="0" fret="17" color="#0080ff" text="" chord="" order="14"/>
+			<note string="1" fret="20" color="#0080ff" text="" chord="" order="15"/>
+			<note string="1" fret="17" color="#0080ff" text="" chord="" order="16"/>
+			<note string="2" fret="19" color="#0080ff" text="" chord="" order="17"/>
+			<note string="2" fret="17" color="#0080ff" text="" chord="" order="18"/>
+			<note string="3" fret="19" color="#0080ff" text="" chord="" order="19"/>
+			<note string="3" fret="17" color="#0080ff" text="" chord="" order="20"/>
+			<note string="4" fret="19" color="#0080ff" text="" chord="" order="21"/>
+			<note string="4" fret="17" color="#0080ff" text="" chord="" order="22"/>
+			<note string="5" fret="20" color="#0080ff" text="" chord="" order="23"/>
+			<note string="5" fret="17" color="#0080ff" text="" chord="" order="24"/>
+		</notes>
+	</project>
+	<project id="100rjao" title="Ejercicio Final ASC" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up</tipoSecuencia>
+			<direccion>false</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>1</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>false</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="5" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="8" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="5" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="7" color="#0080ff" text="" chord="" order="4"/>
+			<note string="3" fret="5" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="7" color="#0080ff" text="" chord="" order="6"/>
+			<note string="2" fret="5" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="7" color="#0080ff" text="" chord="" order="8"/>
+			<note string="1" fret="5" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="8" color="#0080ff" text="" chord="" order="10"/>
+			<note string="0" fret="5" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="8" color="#0080ff" text="" chord="" order="12"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="13"/>
+			<note string="0" fret="8" color="#0080ff" text="" chord="" order="14"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="15"/>
+			<note string="1" fret="8" color="#0080ff" text="" chord="" order="16"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="17"/>
+			<note string="2" fret="7" color="#0080ff" text="" chord="" order="18"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="19"/>
+			<note string="3" fret="7" color="#0080ff" text="" chord="" order="20"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="21"/>
+			<note string="4" fret="7" color="#0080ff" text="" chord="" order="22"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="23"/>
+			<note string="5" fret="8" color="#0080ff" text="" chord="" order="24"/>
+			<note string="5" fret="8" color="#0080ff" text="" chord="" order="25"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="26"/>
+			<note string="4" fret="7" color="#0080ff" text="" chord="" order="27"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="28"/>
+			<note string="3" fret="7" color="#0080ff" text="" chord="" order="29"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="30"/>
+			<note string="2" fret="7" color="#0080ff" text="" chord="" order="31"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="32"/>
+			<note string="1" fret="8" color="#0080ff" text="" chord="" order="33"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="34"/>
+			<note string="0" fret="8" color="#0080ff" text="" chord="" order="35"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="36"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="37"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="38"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="39"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="40"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="41"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="42"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="43"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="44"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="45"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="46"/>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="47"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="48"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="49"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="50"/>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="51"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="52"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="53"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="54"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="55"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="56"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="57"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="58"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="59"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="60"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="61"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="62"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="63"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="64"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="65"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="66"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="67"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="68"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="69"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="70"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="71"/>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="72"/>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="73"/>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="74"/>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="75"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="76"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="77"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="78"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="79"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="80"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="81"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="82"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="83"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="84"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="85"/>
+			<note string="0" fret="17" color="#0080ff" text="" chord="" order="86"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="87"/>
+			<note string="1" fret="17" color="#0080ff" text="" chord="" order="88"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="89"/>
+			<note string="2" fret="17" color="#0080ff" text="" chord="" order="90"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="91"/>
+			<note string="3" fret="17" color="#0080ff" text="" chord="" order="92"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="93"/>
+			<note string="4" fret="17" color="#0080ff" text="" chord="" order="94"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="95"/>
+			<note string="5" fret="17" color="#0080ff" text="" chord="" order="96"/>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="97"/>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="98"/>
+			<note string="5" fret="17" color="#0080ff" text="" chord="" order="99"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="100"/>
+			<note string="4" fret="17" color="#0080ff" text="" chord="" order="101"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="102"/>
+			<note string="3" fret="17" color="#0080ff" text="" chord="" order="103"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="104"/>
+			<note string="2" fret="17" color="#0080ff" text="" chord="" order="105"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="106"/>
+			<note string="1" fret="17" color="#0080ff" text="" chord="" order="107"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="108"/>
+			<note string="0" fret="17" color="#0080ff" text="" chord="" order="109"/>
+			<note string="0" fret="20" color="#0080ff" text="" chord="" order="110"/>
+			<note string="0" fret="17" color="#0080ff" text="" chord="" order="111"/>
+			<note string="1" fret="20" color="#0080ff" text="" chord="" order="112"/>
+			<note string="1" fret="17" color="#0080ff" text="" chord="" order="113"/>
+			<note string="2" fret="19" color="#0080ff" text="" chord="" order="114"/>
+			<note string="2" fret="17" color="#0080ff" text="" chord="" order="115"/>
+			<note string="3" fret="19" color="#0080ff" text="" chord="" order="116"/>
+			<note string="3" fret="17" color="#0080ff" text="" chord="" order="117"/>
+			<note string="4" fret="19" color="#0080ff" text="" chord="" order="118"/>
+			<note string="4" fret="17" color="#0080ff" text="" chord="" order="119"/>
+			<note string="5" fret="20" color="#0080ff" text="" chord="" order="120"/>
+			<note string="5" fret="17" color="#0080ff" text="" chord="" order="121"/>
+		</notes>
+	</project>
+	<project id="12y0b2" title="Ejercicio Final DESC" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up</tipoSecuencia>
+			<direccion>false</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>1</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>90</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>false</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="5" fret="17" color="#0080ff" text="" chord="" order="1"/>
+			<note string="5" fret="20" color="#0080ff" text="" chord="" order="2"/>
+			<note string="4" fret="17" color="#0080ff" text="" chord="" order="3"/>
+			<note string="4" fret="19" color="#0080ff" text="" chord="" order="4"/>
+			<note string="3" fret="17" color="#0080ff" text="" chord="" order="5"/>
+			<note string="3" fret="19" color="#0080ff" text="" chord="" order="6"/>
+			<note string="2" fret="17" color="#0080ff" text="" chord="" order="7"/>
+			<note string="2" fret="19" color="#0080ff" text="" chord="" order="8"/>
+			<note string="1" fret="17" color="#0080ff" text="" chord="" order="9"/>
+			<note string="1" fret="20" color="#0080ff" text="" chord="" order="10"/>
+			<note string="0" fret="17" color="#0080ff" text="" chord="" order="11"/>
+			<note string="0" fret="20" color="#0080ff" text="" chord="" order="12"/>
+			<note string="0" fret="17" color="#0080ff" text="" chord="" order="13"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="14"/>
+			<note string="1" fret="17" color="#0080ff" text="" chord="" order="15"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="16"/>
+			<note string="2" fret="17" color="#0080ff" text="" chord="" order="17"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="18"/>
+			<note string="3" fret="17" color="#0080ff" text="" chord="" order="19"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="20"/>
+			<note string="4" fret="17" color="#0080ff" text="" chord="" order="21"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="22"/>
+			<note string="5" fret="17" color="#0080ff" text="" chord="" order="23"/>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="24"/>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="25"/>
+			<note string="5" fret="17" color="#0080ff" text="" chord="" order="26"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="27"/>
+			<note string="4" fret="17" color="#0080ff" text="" chord="" order="28"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="29"/>
+			<note string="3" fret="17" color="#0080ff" text="" chord="" order="30"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="31"/>
+			<note string="2" fret="17" color="#0080ff" text="" chord="" order="32"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="33"/>
+			<note string="1" fret="17" color="#0080ff" text="" chord="" order="34"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="35"/>
+			<note string="0" fret="17" color="#0080ff" text="" chord="" order="36"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="37"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="38"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="39"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="40"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="41"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="42"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="43"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="44"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="45"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="46"/>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="47"/>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="48"/>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="49"/>
+			<note string="5" fret="15" color="#0080ff" text="" chord="" order="50"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="51"/>
+			<note string="4" fret="15" color="#0080ff" text="" chord="" order="52"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="53"/>
+			<note string="3" fret="14" color="#0080ff" text="" chord="" order="54"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="55"/>
+			<note string="2" fret="14" color="#0080ff" text="" chord="" order="56"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="57"/>
+			<note string="1" fret="15" color="#0080ff" text="" chord="" order="58"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="59"/>
+			<note string="0" fret="15" color="#0080ff" text="" chord="" order="60"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="61"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="62"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="63"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="64"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="65"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="66"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="67"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="68"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="69"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="70"/>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="71"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="72"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="73"/>
+			<note string="5" fret="12" color="#0080ff" text="" chord="" order="74"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="75"/>
+			<note string="4" fret="12" color="#0080ff" text="" chord="" order="76"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="77"/>
+			<note string="3" fret="12" color="#0080ff" text="" chord="" order="78"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="79"/>
+			<note string="2" fret="12" color="#0080ff" text="" chord="" order="80"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="81"/>
+			<note string="1" fret="13" color="#0080ff" text="" chord="" order="82"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="83"/>
+			<note string="0" fret="12" color="#0080ff" text="" chord="" order="84"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="85"/>
+			<note string="0" fret="8" color="#0080ff" text="" chord="" order="86"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="87"/>
+			<note string="1" fret="8" color="#0080ff" text="" chord="" order="88"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="89"/>
+			<note string="2" fret="7" color="#0080ff" text="" chord="" order="90"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="91"/>
+			<note string="3" fret="7" color="#0080ff" text="" chord="" order="92"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="93"/>
+			<note string="4" fret="7" color="#0080ff" text="" chord="" order="94"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="95"/>
+			<note string="5" fret="8" color="#0080ff" text="" chord="" order="96"/>
+			<note string="5" fret="8" color="#0080ff" text="" chord="" order="97"/>
+			<note string="5" fret="10" color="#0080ff" text="" chord="" order="98"/>
+			<note string="4" fret="7" color="#0080ff" text="" chord="" order="99"/>
+			<note string="4" fret="10" color="#0080ff" text="" chord="" order="100"/>
+			<note string="3" fret="7" color="#0080ff" text="" chord="" order="101"/>
+			<note string="3" fret="10" color="#0080ff" text="" chord="" order="102"/>
+			<note string="2" fret="7" color="#0080ff" text="" chord="" order="103"/>
+			<note string="2" fret="9" color="#0080ff" text="" chord="" order="104"/>
+			<note string="1" fret="8" color="#0080ff" text="" chord="" order="105"/>
+			<note string="1" fret="10" color="#0080ff" text="" chord="" order="106"/>
+			<note string="0" fret="8" color="#0080ff" text="" chord="" order="107"/>
+			<note string="0" fret="10" color="#0080ff" text="" chord="" order="108"/>
+			<note string="0" fret="8" color="#0080ff" text="" chord="" order="109"/>
+			<note string="0" fret="5" color="#0080ff" text="" chord="" order="110"/>
+			<note string="1" fret="8" color="#0080ff" text="" chord="" order="111"/>
+			<note string="1" fret="5" color="#0080ff" text="" chord="" order="112"/>
+			<note string="2" fret="7" color="#0080ff" text="" chord="" order="114"/>
+			<note string="2" fret="5" color="#0080ff" text="" chord="" order="115"/>
+			<note string="3" fret="7" color="#0080ff" text="" chord="" order="116"/>
+			<note string="3" fret="5" color="#0080ff" text="" chord="" order="117"/>
+			<note string="4" fret="7" color="#0080ff" text="" chord="" order="118"/>
+			<note string="4" fret="5" color="#0080ff" text="" chord="" order="119"/>
+			<note string="5" fret="8" color="#0080ff" text="" chord="" order="120"/>
+			<note string="5" fret="5" color="#0080ff" text="" chord="" order="121"/>
+		</notes>
+	</project>
+	<project id="35svuh" title="Backing Track Am" category="1bk4n2t" projectType="multimedia">
+		<resources>
+			<resource type="iframe" content="&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/sdOKaJwDHzM?si=_hYnVB0xT7e8u1Au&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen&gt;&lt;/iframe&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="1ajhbda" title="Patrón pentatónica tresillo" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>12/8</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up</tipoSecuencia>
+			<direccion>false</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>1</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>66</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="0" fret="8" color="#ffffff" text="" chord="" order="1"/>
+			<note string="0" fret="5" color="#ffffff" text="" chord="" order="2"/>
+			<note string="1" fret="8" color="#ffffff" text="" chord="" order="3"/>
+			<note string="0" fret="5" color="#ffffff" text="" chord="" order="4"/>
+			<note string="1" fret="8" color="#ffffff" text="" chord="" order="5"/>
+			<note string="1" fret="5" color="#ffffff" text="" chord="" order="6"/>
+			<note string="1" fret="8" color="#ffffff" text="" chord="" order="7"/>
+			<note string="1" fret="5" color="#ffffff" text="" chord="" order="8"/>
+			<note string="2" fret="7" color="#ffffff" text="" chord="" order="9"/>
+			<note string="1" fret="5" color="#ffffff" text="" chord="" order="10"/>
+			<note string="2" fret="7" color="#ffffff" text="" chord="" order="11"/>
+			<note string="2" fret="5" color="#ffffff" text="" chord="" order="12"/>
+			<note string="2" fret="7" color="#ffffff" text="" chord="" order="13"/>
+			<note string="2" fret="5" color="#ffffff" text="" chord="" order="14"/>
+			<note string="3" fret="7" color="#ffffff" text="" chord="" order="15"/>
+			<note string="2" fret="5" color="#ffffff" text="" chord="" order="16"/>
+			<note string="3" fret="7" color="#ffffff" text="" chord="" order="17"/>
+			<note string="3" fret="5" color="#ffffff" text="" chord="" order="18"/>
+			<note string="3" fret="7" color="#ffffff" text="" chord="" order="19"/>
+			<note string="3" fret="5" color="#ffffff" text="" chord="" order="20"/>
+			<note string="4" fret="7" color="#ffffff" text="" chord="" order="21"/>
+			<note string="3" fret="5" color="#ffffff" text="" chord="" order="22"/>
+			<note string="4" fret="7" color="#ffffff" text="" chord="" order="23"/>
+			<note string="4" fret="5" color="#ffffff" text="" chord="" order="24"/>
+			<note string="4" fret="7" color="#ffffff" text="" chord="" order="25"/>
+			<note string="4" fret="5" color="#ffffff" text="" chord="" order="26"/>
+			<note string="5" fret="8" color="#ffffff" text="" chord="" order="27"/>
+			<note string="5" fret="5" color="#ffffff" text="" chord="" order="28"/>
+		</notes>
+	</project>
+	<project id="ou5bm2" title="Patrón pentatónica corcheas" category="1bk4n2t" projectType="fretboard">
+		<settings>
+			<fretboardType>sequence</fretboardType>
+			<orientation>horizontal</orientation>
+			<fretboardStyle>maple</fretboardStyle>
+			<fretCount>24</fretCount>
+			<displayMode>true</displayMode>
+			<inlays>true</inlays>
+			<rotated>false</rotated>
+			<bar>4/4</bar>
+			<figure>2</figure>
+			<tipoSecuencia>up</tipoSecuencia>
+			<direccion>false</direccion>
+			<countInBars>1</countInBars>
+			<playerRepeats>1</playerRepeats>
+			<isFretboardVisible>true</isFretboardVisible>
+			<isScoreVisible>true</isScoreVisible>
+			<currentInstrument>piano</currentInstrument>
+			<fretNumbers>1</fretNumbers>
+			<showFretNumbers>true</showFretNumbers>
+			<bpm>66</bpm>
+			<key>C</key>
+			<scoreStaves>all</scoreStaves>
+			<scoreLayout>vertical</scoreLayout>
+			<scoreScale>auto</scoreScale>
+			<swing>false</swing>
+			<metronomeOn>true</metronomeOn>
+			<notation>anglo</notation>
+		</settings>
+		<notes>
+			<note string="0" fret="8" color="#ffffff" text="" chord="" order="1"/>
+			<note string="0" fret="5" color="#ffffff" text="" chord="" order="2"/>
+			<note string="1" fret="8" color="#ffffff" text="" chord="" order="3"/>
+			<note string="1" fret="5" color="#ffffff" text="" chord="" order="4"/>
+			<note string="0" fret="5" color="#ffffff" text="" chord="" order="5"/>
+			<note string="1" fret="8" color="#ffffff" text="" chord="" order="6"/>
+			<note string="1" fret="5" color="#ffffff" text="" chord="" order="7"/>
+			<note string="2" fret="7" color="#ffffff" text="" chord="" order="8"/>
+			<note string="1" fret="8" color="#ffffff" text="" chord="" order="9"/>
+			<note string="1" fret="5" color="#ffffff" text="" chord="" order="10"/>
+			<note string="2" fret="7" color="#ffffff" text="" chord="" order="11"/>
+			<note string="2" fret="5" color="#ffffff" text="" chord="" order="12"/>
+			<note string="1" fret="5" color="#ffffff" text="" chord="" order="13"/>
+			<note string="2" fret="7" color="#ffffff" text="" chord="" order="14"/>
+			<note string="2" fret="5" color="#ffffff" text="" chord="" order="15"/>
+			<note string="3" fret="7" color="#ffffff" text="" chord="" order="16"/>
+			<note string="2" fret="7" color="#ffffff" text="" chord="" order="17"/>
+			<note string="2" fret="5" color="#ffffff" text="" chord="" order="18"/>
+			<note string="3" fret="7" color="#ffffff" text="" chord="" order="19"/>
+			<note string="3" fret="5" color="#ffffff" text="" chord="" order="20"/>
+			<note string="2" fret="5" color="#ffffff" text="" chord="" order="21"/>
+			<note string="3" fret="7" color="#ffffff" text="" chord="" order="22"/>
+			<note string="3" fret="5" color="#ffffff" text="" chord="" order="23"/>
+			<note string="4" fret="7" color="#ffffff" text="" chord="" order="24"/>
+			<note string="3" fret="7" color="#ffffff" text="" chord="" order="25"/>
+			<note string="3" fret="5" color="#ffffff" text="" chord="" order="26"/>
+			<note string="4" fret="7" color="#ffffff" text="" chord="" order="27"/>
+			<note string="4" fret="5" color="#ffffff" text="" chord="" order="28"/>
+			<note string="3" fret="5" color="#ffffff" text="" chord="" order="29"/>
+			<note string="4" fret="7" color="#ffffff" text="" chord="" order="30"/>
+			<note string="4" fret="5" color="#ffffff" text="" chord="" order="31"/>
+			<note string="5" fret="8" color="#ffffff" text="" chord="" order="32"/>
+			<note string="5" fret="5" color="#ffffff" text="" chord="" order="33"/>
+		</notes>
+	</project>
+</library>
