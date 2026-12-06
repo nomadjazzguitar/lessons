@@ -2,9 +2,9 @@
 <library version="16.3" id="qem4ja" type="library" created="19/11/2026" modified="27/11/2026" level="3" name="Escala de tonos">
 	<desc>Whole Tone Scale and Augmented chord</desc>
 	<categories>
-		<category id="1wfvnni">2026/11/19 Patrón G7+</category>
-		<category id="7fhwk2">2026/11/25 Acordes y arpegios triada</category>
-		<category id="mgla8v">2026/11/25 Acordes y arpegios cuatriada</category>
+		<category id="1wfvnni">2026/11/19 Patrones G7+</category>
+		<category id="7fhwk2">2026/11/25 Triadas: Acordes y arpegios</category>
+		<category id="mgla8v">2026/11/25 Cuatriadas: Acordes y arpegios</category>
 		<category id="kq9gwn">2026/11/26 Escala de tonos</category>
 	</categories>
 	<project id="1hmx52x" title="G7+ All Patterns" category="1wfvnni" projectType="multimedia">
