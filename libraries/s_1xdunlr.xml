@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<library version="11.9" id="s_1xdunlr" type="student" created="05/10/2026" modified="01/12/2026" level="1" name="Mis Clases online">
+<library version="12.6" id="s_1xdunlr" type="student" created="05/10/2026" modified="14/12/2026" level="1" name="Mis Clases online">
 	<desc></desc>
 	<categories>
 		<category id="c3gtir">Google Meet</category>
@@ -10,6 +10,7 @@
 		<category id="1tejhst">16/11/2026 Acordes por cuartas, Temas</category>
 		<category id="1u2rdds">23/11/2026 Repaso Modos y Blues. Test</category>
 		<category id="146u24f">30/11/2026 Pentatónicas en diatónica</category>
+		<category id="355vz5">14/12/2026</category>
 	</categories>
 	<project id="1phsmbb" title="Acceso Reuniones Online" category="c3gtir" projectType="multimedia">
 		<resources>
@@ -940,6 +941,50 @@
 		<resources>
 			<resource type="audio" content="D Natural Blues Backing Track.mp3" width="100" />
 			<resource type="audio" content="15 So What(Melody).mp3" width="100" />
+		</resources>
+	</project>
+	<project id="12ht39r" title="Resumen clase" category="355vz5" projectType="multimedia">
+		<resources>
+			<resource type="text" content="&lt;![CDATA[&lt;h2&gt;Resumen clase online - 14/12/2026&lt;/h2&gt;
+
+&lt;p&gt;Hemos visto y tocado el tema &quot;Chameleon&quot; de Herbie Hancock. Es un tema modal basado en un IIm-V7 en Bbm7 y Eb7&lt;7p&gt;
+
+&lt;b&gt;Tareas:&lt;/b&gt;
+&lt;ul&gt;
+&lt;li&gt;Tocar las 3 pentatónicas menores de la tonalidad: Bm penta, Cm penta y Fm penta.&lt;/li&gt;
+&lt;li&gt;Acompañar con los nuevos acordes propuestos, que tiene tensiones 9, 11 u 13. O los acordes sus4&lt;/li&gt;
+&lt;/ul&gt;]]&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="tg3sc7" title="Tema: Chameleon" category="355vz5" projectType="multimedia">
+		<resources>
+			<resource type="iframe" content="&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/kez59CTli9s?si=Fxjkgxc6E7wC1shZ&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen&gt;&lt;/iframe&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="zf2lc1" title="Acordes sus4" category="355vz5" projectType="multimedia">
+		<resources>
+			<resource type="text" content="&lt;![CDATA[Vamos a hacer una lista de acordes sus4. Un acorde sus4 suele ser un acorde dominante, aunque también se puede utilizar para acordes menores. Los sus4 reemplazan la tercera por la cuartas, es por eso que si quitamos la tercera mayor y la tercera mayor queda una sensación de acorde &quot;suspendido&quot;.]]&gt;" width="100" />
+			<resource type="image" content="Sergio - Dm (2).png" width="70" />
+			<resource type="image" content="Sergio - Dm (3).png" width="70" />
+			<resource type="image" content="Sergio - D (2).png" width="70" />
+			<resource type="image" content="Sergio - Am (2).png" width="70" />
+			<resource type="image" content="Sergio - A (1).png" width="70" />
+		</resources>
+	</project>
+	<project id="r63zs2" title="Otros acordes (9, 11, 13)" category="355vz5" projectType="multimedia">
+		<resources>
+			<resource type="text" content="&lt;![CDATA[Otros acordes con 9, 6 o 11, tanto para menores como para dominantes:]]&gt;" width="100" />
+			<resource type="image" content="Sergio - Dm (1).png" width="70" />
+			<resource type="image" content="Sergio - Am (4).png" width="70" />
+			<resource type="image" content="Sergio - Am (1).png" width="70" />
+			<resource type="image" content="Sergio - Am (3).png" width="70" />
+			<resource type="image" content="Sergio - D (1).png" width="70" />
+			<resource type="image" content="Sergio - A (2).png" width="70" />
+		</resources>
+	</project>
+	<project id="1n6dhjn" title="Pentatónicas Chameleon" category="355vz5" projectType="multimedia">
+		<resources>
+			<resource type="text" content="&lt;![CDATA[&lt;p&gt;Chameleon esta en la tonalidad de Ab&lt;/p&gt; &lt;p&gt;Las tres pentatónicas menores son: &lt;/p&gt; &lt;ul&gt; &lt;li&gt;Bm pentatónica: IIº grado. Dórico&lt;/li&gt; &lt;li&gt;Cm pentatónica: IIIº grado. Frigio&lt;/li&gt; &lt;li&gt;Fm pentatónica: IVº grado. Eólico&lt;/li&gt; &lt;/ul&gt;]]&gt;" width="100" />
 		</resources>
 	</project>
 </library>
