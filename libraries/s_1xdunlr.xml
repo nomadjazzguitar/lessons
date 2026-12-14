@@ -947,7 +947,9 @@
 		<resources>
 			<resource type="text" content="&lt;![CDATA[&lt;h2&gt;Resumen clase online - 14/12/2026&lt;/h2&gt;
 
-&lt;p&gt;Hemos visto y tocado el tema &quot;Chameleon&quot; de Herbie Hancock. Es un tema modal basado en un IIm-V7 en Bbm7 y Eb7&lt;7p&gt;
+&lt;p&gt;Hemos visto y tocado el tema &quot;Chameleon&quot; de Herbie Hancock. Es un tema modal basado en un IIm-V7 en Bbm7 y Eb7&lt;/p&gt;
+
+&lt;p&gt;Chameleon esta en la tonalidad de Ab&lt;/p&gt; &lt;p&gt;Las tres pentatónicas menores son: &lt;/p&gt; &lt;ul&gt; &lt;li&gt;Bbm pentatónica: IIº grado. Dórico&lt;/li&gt; &lt;li&gt;Cm pentatónica: IIIº grado. Frigio&lt;/li&gt; &lt;li&gt;Fm pentatónica: IVº grado. Eólico&lt;/li&gt; &lt;/ul&gt;
 
 &lt;b&gt;Tareas:&lt;/b&gt;
 &lt;ul&gt;
@@ -980,11 +982,6 @@
 			<resource type="image" content="Sergio - Am (3).png" width="70" />
 			<resource type="image" content="Sergio - D (1).png" width="70" />
 			<resource type="image" content="Sergio - A (2).png" width="70" />
-		</resources>
-	</project>
-	<project id="1n6dhjn" title="Pentatónicas Chameleon" category="355vz5" projectType="multimedia">
-		<resources>
-			<resource type="text" content="&lt;![CDATA[&lt;p&gt;Chameleon esta en la tonalidad de Ab&lt;/p&gt; &lt;p&gt;Las tres pentatónicas menores son: &lt;/p&gt; &lt;ul&gt; &lt;li&gt;Bm pentatónica: IIº grado. Dórico&lt;/li&gt; &lt;li&gt;Cm pentatónica: IIIº grado. Frigio&lt;/li&gt; &lt;li&gt;Fm pentatónica: IVº grado. Eólico&lt;/li&gt; &lt;/ul&gt;]]&gt;" width="100" />
 		</resources>
 	</project>
 </library>
