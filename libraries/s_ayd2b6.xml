@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<library version="4.4" id="s_ayd2b6" type="student" created="01/12/2026" modified="01/12/2026" level="1" name="Mis Clases online">
+<library version="5.2" id="s_ayd2b6" type="student" created="01/12/2026" modified="15/12/2026" level="1" name="Mis Clases online">
 	<desc></desc>
 	<categories>
 		<category id="1bk4n2t">01/12/2026 Pentatónicas</category>
+		<category id="1aqszt5">15/12/2026 Layla</category>
 	</categories>
 	<project id="5gyger" title="Resumen de clase" category="1bk4n2t" projectType="multimedia">
 		<resources>
@@ -858,11 +859,6 @@
 			<note string="5" fret="5" color="#0080ff" text="" chord="" order="121"/>
 		</notes>
 	</project>
-	<project id="35svuh" title="Backing Track Am" category="1bk4n2t" projectType="multimedia">
-		<resources>
-			<resource type="iframe" content="&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/sdOKaJwDHzM?si=_hYnVB0xT7e8u1Au&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen&gt;&lt;/iframe&gt;" width="100" />
-		</resources>
-	</project>
 	<project id="1ajhbda" title="Patrón pentatónica tresillo" category="1bk4n2t" projectType="fretboard">
 		<settings>
 			<fretboardType>sequence</fretboardType>
@@ -987,5 +983,73 @@
 			<note string="5" fret="8" color="#ffffff" text="" chord="" order="32"/>
 			<note string="5" fret="5" color="#ffffff" text="" chord="" order="33"/>
 		</notes>
+	</project>
+	<project id="35svuh" title="Backing Track Am" category="1bk4n2t" projectType="multimedia">
+		<resources>
+			<resource type="iframe" content="&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/sdOKaJwDHzM?si=_hYnVB0xT7e8u1Au&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen&gt;&lt;/iframe&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="1rxgm8r" title="Resumen clase" category="1aqszt5" projectType="multimedia">
+		<resources>
+			<resource type="text" content="&lt;![CDATA[&lt;h2&gt;Resumen de la clase – 15/12/2026&lt;/h2&gt;
+
+&lt;p&gt;&lt;strong&gt;Tema principal:&lt;/strong&gt; Trabajo de ligados ascendentes y descendentes sobre la pentatónica, control técnico y patrones de guitarra.&lt;/p&gt;
+
+&lt;h4&gt;1. Técnica de ligados&lt;/h4&gt;
+&lt;ul&gt;
+    &lt;li&gt;Práctica de ligados ascendentes y descendentes utilizando la escala pentatónica.&lt;/li&gt;
+    &lt;li&gt;Control de los dedos de la mano izquierda, alternando el uso del anular y el meñique.&lt;/li&gt;
+    &lt;li&gt;Importancia de apagar las cuerdas que no se utilizan para evitar sonidos indeseados.&lt;/li&gt;
+    &lt;li&gt;Uso del metrónomo a un tempo lento para mejorar la precisión y la regularidad.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h4&gt;2. Patrones y control del sonido&lt;/h4&gt;
+&lt;ul&gt;
+    &lt;li&gt;Trabajo de patrones sobre distintas cuerdas, prestando atención a la fuerza y claridad de cada nota.&lt;/li&gt;
+    &lt;li&gt;Práctica de movimientos ascendentes y descendentes sin tirar demasiado de las cuerdas para evitar que se desafinen.&lt;/li&gt;
+    &lt;li&gt;Introducción de patrones inspirados en «Orion», de Metallica.&lt;/li&gt;
+    &lt;li&gt;Incorporación de notas ligadas al final de las frases.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h4&gt;3. Pentatónica y simetría del mástil&lt;/h4&gt;
+&lt;ul&gt;
+    &lt;li&gt;Repaso de la organización simétrica de la guitarra y de cómo se repiten las posiciones de las escalas por octavas.&lt;/li&gt;
+    &lt;li&gt;Observación de las particularidades de la segunda cuerda (Si) en la distribución de los patrones.&lt;/li&gt;
+    &lt;li&gt;Trabajo de una frase sobre la pentatónica, que se grabará para facilitar su estudio.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h4&gt;Trabajo para practicar&lt;/h4&gt;
+&lt;ul&gt;
+    &lt;li&gt;Practicar diariamente los ligados ascendentes y descendentes con metrónomo, empezando despacio.&lt;/li&gt;
+    &lt;li&gt;Mejorar la limpieza de ejecución apagando las cuerdas que no se utilizan.&lt;/li&gt;
+    &lt;li&gt;Repasar los patrones trabajados y la frase grabada en clase.&lt;/li&gt;
+    &lt;li&gt;Prestar atención a la fuerza de los dedos y evitar estirar demasiado las cuerdas.&lt;/li&gt;
+&lt;/ul&gt;]]&gt;" width="70" />
+		</resources>
+	</project>
+	<project id="2l616e" title="Ligados pentatónica" category="1aqszt5" projectType="multimedia">
+		<resources>
+			<resource type="video" content="20261215-11-42.webm" width="100" />
+		</resources>
+	</project>
+	<project id="1h1wb7j" title="Layla SOLO" category="1aqszt5" projectType="multimedia">
+		<resources>
+			<resource type="video" content="20261215-12-25.webm" width="100" />
+		</resources>
+	</project>
+	<project id="1aa0sm0" title="Layla Acoustic" category="1aqszt5" projectType="multimedia">
+		<resources>
+			<resource type="iframe" content="&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/EOs0qeiJyIg?si=_c_Tgp3bSwFy01Fs&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen&gt;&lt;/iframe&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="8ljhbb" title="Layla Electric" category="1aqszt5" projectType="multimedia">
+		<resources>
+			<resource type="iframe" content="&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/fX5USg8_1gA?si=k94N0D-elm0ysek-&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen&gt;&lt;/iframe&gt;" width="100" />
+		</resources>
+	</project>
+	<project id="1vq8nog" title="Layla Backing Track" category="1aqszt5" projectType="multimedia">
+		<resources>
+			<resource type="iframe" content="&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/AnJVLKysNNM?si=p_Ew7mUtawJKQ3aM&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen&gt;&lt;/iframe&gt;" width="100" />
+		</resources>
 	</project>
 </library>
