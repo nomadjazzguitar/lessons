@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<library version="5.5" id="s_ayd2b6" type="student" created="01/12/2026" modified="15/12/2026" level="1" name="Mis Clases online">
+<library version="5.8" id="s_ayd2b6" type="student" created="01/12/2026" modified="17/12/2026" level="1" name="Mis Clases online">
 	<desc></desc>
 	<categories>
 		<category id="1bk4n2t">01/12/2026 Pentatónicas</category>
@@ -1046,7 +1046,7 @@
 			<scoreScale>auto</scoreScale>
 			<swing>false</swing>
 			<metronomeOn>true</metronomeOn>
-			<notation></notation>
+			<notation>latin</notation>
 		</settings>
 		<notes>
 			<note string="5" fret="5" color="#0080ff" text="" chord="" order="1"/>
@@ -1095,7 +1095,7 @@
 			<scoreScale>auto</scoreScale>
 			<swing>false</swing>
 			<metronomeOn>true</metronomeOn>
-			<notation></notation>
+			<notation>latin</notation>
 		</settings>
 		<notes>
 			<note string="5" fret="8" color="#0080ff" text="" chord="" order="1"/>
@@ -1144,7 +1144,7 @@
 			<scoreScale>auto</scoreScale>
 			<swing>false</swing>
 			<metronomeOn>true</metronomeOn>
-			<notation></notation>
+			<notation>latin</notation>
 		</settings>
 		<notes>
 			<note string="5" fret="3" color="#0080ff" text="" chord="" order="2"/>
